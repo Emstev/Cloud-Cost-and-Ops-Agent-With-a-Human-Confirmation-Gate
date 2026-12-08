@@ -12,7 +12,7 @@
 
 ---
 
-##  The problem
+## The problem
 
 Northwind Retail runs its shop on AWS. Every Monday the finance lead asks the cloud team the same two questions:
 
@@ -21,7 +21,7 @@ Northwind Retail runs its shop on AWS. Every Monday the finance lead asks the cl
 
 To answer, someone opens **Cost Explorer**, **CloudWatch** and the **EC2 console** and puts the numbers together by hand.
 
-## The solution
+##  The solution
 
 An **AI agent** with four small tools. The model reads the question, picks the tools, and writes a short answer from what the tools return.
 
@@ -38,7 +38,7 @@ A small web page, **Ask the Cloud**, lets the finance lead ask questions and cli
 
 ---
 
-## 🧰 Tech stack
+##  Tech stack
 
 | Layer | Tool | Purpose |
 |---|---|---|
@@ -57,7 +57,7 @@ A small web page, **Ask the Cloud**, lets the finance lead ask questions and cli
 
 ---
 
-## Step-by-step setup
+##  Step-by-step setup
 
 ### Task 1: Prepare the account
 
@@ -280,7 +280,7 @@ Build a one-page site (Northwind Retail **Cloud Desk**) with:
 
 ---
 
-## 📊 What the agent found
+## What the agent found
 
 | Spend by service | Previous | Current | Change |
 |---|---|---|---|
@@ -288,7 +288,7 @@ Build a one-page site (Northwind Retail **Cloud Desk**) with:
 | Tax | $0.01 | $0.15 | +$0.14 |
 | AWS Config | $0.29 | $0.19 | −$0.10 |
 
->  These are tiny lab amounts. The point is the method: live numbers, with the source named, and a note that **the newest day can be incomplete**.
+> These are tiny lab amounts. The point is the method: live numbers, with the source named, and a note that **the newest day can be incomplete**.
 
 | Health | Finding |
 |---|---|
@@ -297,7 +297,7 @@ Build a one-page site (Northwind Retail **Cloud Desk**) with:
 
 ---
 
-## 🧑‍💼 What a person must check
+## What a person must check
 
 | Check | Why |
 |---|---|
@@ -318,7 +318,7 @@ Build a one-page site (Northwind Retail **Cloud Desk**) with:
 | Region | London only, so data stays in the UK |
 | Evidence | A log line and a trace for every question |
 
-## 🧹 Clean up
+## Clean up
 
 1. Delete the CloudFormation stack **`AgentCore-CostOpsLab-default`** (the role, its policies and the runtime go together).
 2. Terminate the EC2 test instance `w4-ops-agent-test`.
@@ -326,10 +326,10 @@ Build a one-page site (Northwind Retail **Cloud Desk**) with:
 4. Remove the CloudShell project: `rm -rf /tmp/CostOpsLab ~/CostOpsLab`.
 5. Take down the Ask the Cloud page and its passcode.
 
-## 🗂️ Suggested repo structure
+## Suggested repo structure
 
 ```
-cloud-cost-and-ops-agent/
+Cloud-Cost-and-Ops-Agent-With-a-Human-Confirmation-Gate/
 ├── README.md
 ├── architecture.svg
 ├── app/CostOpsAgent/main.py        # agent, system prompt and four tools
@@ -341,7 +341,7 @@ cloud-cost-and-ops-agent/
 
 > ⚠️ Before you commit, search the repo for your **account ID**, the **passcode** and any access keys.
 
-##  Next steps
+## Next steps
 
 - Add a CloudWatch alarm on spend, so the agent is asked *before* Monday
 - Add an email or Slack summary every Monday
@@ -353,6 +353,6 @@ cloud-cost-and-ops-agent/
 
 Built as part of the **Cloudboosta Academy** AI on AWS course.
 
-**Emmanuel Ekwonu**: Cloud / DevOps / SRE engineer
+**Emmanuel Ekwonu**: Cloud / DevOps / SRE engineer.
 
 `#LearningWithCloudboosta` `#AmazonBedrock` `#AgentCore` `#StrandsAgents` `#AWS`

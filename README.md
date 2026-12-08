@@ -1,4 +1,4 @@
-# ☁️ Cloud Cost and Ops Agent You Can Question (Strands + Amazon Nova Lite + AgentCore)
+# ☁️ Cloud Cost and Ops Agent With a Human Confirmation Gate (Strands + Amazon Nova Lite + AgentCore)
 
 > Ask in plain English: **"Why did our spend rise this week?"** or **"Is anything unhealthy?"** and get an answer built from **live AWS data**. The agent can also stop a forgotten test server, but **only a tagged test server, and only after a person confirms**.
 

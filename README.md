@@ -8,7 +8,7 @@
 ![Region](https://img.shields.io/badge/Region-eu--west--2-blue)
 ![Built with](https://img.shields.io/badge/Built%20with-Cloudboosta-purple)
 
-![Architecture](architecture)
+![Architecture](architecture.png)
 
 ---
 

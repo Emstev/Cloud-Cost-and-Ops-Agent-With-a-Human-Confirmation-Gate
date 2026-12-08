@@ -12,7 +12,7 @@
 
 ---
 
-## 📌 The problem
+##  The problem
 
 Northwind Retail runs its shop on AWS. Every Monday the finance lead asks the cloud team the same two questions:
 
@@ -21,7 +21,7 @@ Northwind Retail runs its shop on AWS. Every Monday the finance lead asks the cl
 
 To answer, someone opens **Cost Explorer**, **CloudWatch** and the **EC2 console** and puts the numbers together by hand.
 
-## 💡 The solution
+## The solution
 
 An **AI agent** with four small tools. The model reads the question, picks the tools, and writes a short answer from what the tools return.
 
@@ -32,7 +32,7 @@ An **AI agent** with four small tools. The model reads the question, picks the t
 | `list_running_instances` | Which EC2 servers are running | 🟢 Read only |
 | `stop_test_instance` | Stops **one tagged test server**, after a typed confirmation phrase | 🔴 Needs your Yes |
 
-> 💡 **Plain English:** an *agent* is a model that can call tools. The model does not know your AWS bill. The tools fetch it, and the model explains it.
+>  **Plain English:** an *agent* is a model that can call tools. The model does not know your AWS bill. The tools fetch it, and the model explains it.
 
 A small web page, **Ask the Cloud**, lets the finance lead ask questions and click **Yes** before any stop.
 
@@ -53,11 +53,11 @@ A small web page, **Ask the Cloud**, lets the finance lead ask questions and cli
 
 **Region:** `eu-west-2` (London), so prompts and account data stay in the UK.
 
-> 💰 **Cost note:** each Cost Explorer request costs **USD 0.01**, so the tool keeps results for an hour. Asking the same thing again does not add a request.
+>  **Cost note:** each Cost Explorer request costs **USD 0.01**, so the tool keeps results for an hour. Asking the same thing again does not add a request.
 
 ---
 
-## 🚀 Step-by-step setup
+## Step-by-step setup
 
 ### Task 1: Prepare the account
 
@@ -91,7 +91,7 @@ export UV_CACHE_DIR=/tmp/uv-cache npm_config_cache=/tmp/npm-cache AWS_REGION=eu-
 cd /tmp
 ```
 
-> 💡 **Plain English:** `/tmp` has more room than the home folder, so the install does not run out of space. If your home folder is nearly full, delete old project folders first (`rm -rf ~/CostOpsLab`).
+>  **Plain English:** `/tmp` has more room than the home folder, so the install does not run out of space. If your home folder is nearly full, delete old project folders first (`rm -rf ~/CostOpsLab`).
 
 > ✅ **Checkpoint:** `df -h ~ /tmp` shows room in `/tmp`.
 
@@ -198,7 +198,7 @@ agentcore dev "Why did our spend rise this week?"
 
 > ✅ **Checkpoint:** each answer ends with **Tools used** and **Cost Explorer requests in this session**. The health question shows `0` requests, the spend question shows `1`.
 
-> 📌 **Read the numbers, don't just trust them.** In this local run the agent described AWS Config as a "$0.19 increase", but Config's spend actually fell from $0.29 to $0.19 (−$0.10). The deployed agent and the web page showed the right figures. That is why the answer lists where each number came from, and why a person still reads it.
+>  **Read the numbers, don't just trust them.** In this local run the agent described AWS Config as a "$0.19 increase", but Config's spend actually fell from $0.29 to $0.19 (−$0.10). The deployed agent and the web page showed the right figures. That is why the answer lists where each number came from, and why a person still reads it.
 
 ### Task 5: Deploy to AgentCore Runtime
 
@@ -288,7 +288,7 @@ Build a one-page site (Northwind Retail **Cloud Desk**) with:
 | Tax | $0.01 | $0.15 | +$0.14 |
 | AWS Config | $0.29 | $0.19 | −$0.10 |
 
-> 📌 These are tiny lab amounts. The point is the method: live numbers, with the source named, and a note that **the newest day can be incomplete**.
+>  These are tiny lab amounts. The point is the method: live numbers, with the source named, and a note that **the newest day can be incomplete**.
 
 | Health | Finding |
 |---|---|
@@ -341,7 +341,7 @@ cloud-cost-and-ops-agent/
 
 > ⚠️ Before you commit, search the repo for your **account ID**, the **passcode** and any access keys.
 
-## 🔮 Next steps
+##  Next steps
 
 - Add a CloudWatch alarm on spend, so the agent is asked *before* Monday
 - Add an email or Slack summary every Monday

@@ -10,6 +10,8 @@
 
 ![Architecture](architecture.png)
 
+![Architecture](AsktheCloudpage.png)
+
 ---
 
 ## The problem
